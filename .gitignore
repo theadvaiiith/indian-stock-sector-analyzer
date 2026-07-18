@@ -4,3 +4,10 @@ data/processed/
 .env
 __pycache__/
 .DS_Store
+venv/
+data/raw/
+data/processed/
+.env
+__pycache__/
+.DS_Store
+pipeline.log
