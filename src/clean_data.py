@@ -37,7 +37,7 @@ def clean_stock_df(df):
     missing_before = df[core_cols].isnull().sum().sum()
     if missing_before > 0:
         logger.warning(f"{df['Symbol'].iloc[0]}: {missing_before} missing values found, forward-filling")
-        df[core_cols] = df[core_cols].fillna(method="ffill")
+        df[core_cols] = df[core_cols].ffill()
 
     # Drop rows where Close is still missing after ffill (can't compute returns without it)
     df = df.dropna(subset=["Close"])
